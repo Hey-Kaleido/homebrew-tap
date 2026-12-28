@@ -1,9 +1,9 @@
 cask "kaleido" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.4.2"
-  sha256 arm:   "5c834575051320e499fe0b6298399e8171029b14a752a9aa0086ad8ec042be6a",
-         intel: "5a1f517ddc7b23605391ae945189c29cd24bab58ef08618a9275dbdb0a938cd2"
+  version "0.4.3"
+  sha256 arm:   "56bacdc1c6f136bb32016fd530c5b398aadf465f12ea5252f361083640e3f14e",
+         intel: "32c9042a5d91a6af53dd6c24602d5ff34a9f91c2af3fcfc3ce7ff7525242c7d4"
 
   url "https://github.com/Hey-Kaleido/kaleido/releases/download/v#{version}/Kaleido-macos-#{arch}.dmg"
   name "Kaleido"
